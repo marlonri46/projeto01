@@ -2,4 +2,5 @@
 
 Esse é o meu primeiro projeto ultilizando o **Git** e o **Github**.
 
-- Adcionando mais uma modificação no Readme.md
+- Adicionando mais uma modificação no Readme.md
+- Adicionada uma nova branch no projeto
